@@ -9,7 +9,7 @@
 
 ## 1. Amaç
 
-Bu çalışmada kendi bilgisayarıma zarar vermeden, VirtualBox kullanarak bir sanal makine üzerine Ubuntu kurulumu yaptım. Kurulum sırasında sanal makineye verdiğim işlemci, RAM, disk ve ağ ayarlarını belgeledim, kurulum bittikten sonra da sistemin internete çıkıp çıkmadığını ve kaynakların doğru tanımlanıp tanımlanmadığını terminal komutlarıyla kontrol ettim.
+Bu çalışmada kendi bilgisayarımda VirtualBox kullanarak bir sanal makine üzerine Ubuntu kurulumu yaptım. Kurulum sırasında sanal makineye verdiğim işlemci, RAM, disk ve ağ ayarlarını belgeledim, kurulum bittikten sonra da sistemin internete çıkıp çıkmadığını ve kaynakların doğru tanımlanıp tanımlanmadığını terminal komutlarıyla kontrol ettim.
 
 ---
 
